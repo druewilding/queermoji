@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.4](https://github.com/druewilding/queermoji/compare/v1.5.3...v1.5.4) (2026-12-30)
+
+
+### Chores
+
+* Update dependencies ([#60](https://github.com/druewilding/queermoji/issues/60)) ([23659f1](https://github.com/druewilding/queermoji/commit/23659f137885bd8ef6b63fa03a1ddbf374a2ea37))
+
 ## [1.5.3](https://github.com/druewilding/queermoji/compare/v1.5.2...v1.5.3) (2026-11-20)
 
 
